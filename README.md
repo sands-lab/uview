@@ -4,7 +4,40 @@
 
 MicroView is a cloud-native observability system that uses SmartNIC-to-host communication via RDMA for microservices metrics collection. 
 
-This repository contains instructions to access our artifats and reproduce the experimental results of the NSDI paper **Sketching a Solution to Observability Bloat: In-Situ Metrics  Analytics on IPUs**, Alessandro Cornacchia, Theophilus A. Benson, Muhammad Bilal, Marco Canini
+This repository contains instructions to access our artifats and reproduce the experimental results of the NSDI'26 paper **Observability Is Eating Your Cores: Fine-Grained Analysis of Microservice Metrics with IPU-Hosted Sketches**.
+
+### Research papers
+If you find MicroView relevant to your work, please cite our work:
+
+```
+@inproceedings {uview-nsdi26,
+author = {Alessandro Cornacchia and Theophilus A. Benson and Muhammad Bilal and Marco Canini},
+title = {Observability Is Eating Your Cores: {Fine-Grained} Analysis of Microservice Metrics with {IPU-Hosted} Sketches},
+booktitle = {23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)},
+year = {2026},
+isbn = {978-1-939133-54-0},
+address = {Renton, WA},
+pages = {153--174},
+url = {https://www.usenix.org/conference/nsdi26/presentation/cornacchia},
+publisher = {USENIX Association},
+month = may
+}
+
+@inproceedings{uview-conextsw23,
+author = {Cornacchia, Alessandro and Benson, Theophilus A. and Bilal, Muhammad and Canini, Marco},
+title = {MicroView: Cloud-Native Observability with Temporal Precision},
+year = {2023},
+isbn = {9798400704529},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3630202.3630233},
+booktitle = {Proceedings of the on CoNEXT Student Workshop 2023},
+pages = {7–8},
+numpages = {2},
+location = {Paris, France},
+series = {CoNEXT-SW '23}
+}
+```
 
 ### Contents
 
